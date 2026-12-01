@@ -1,0 +1,12 @@
+## Qué resuelve este PR
+
+- Paso trabajado:
+- Issue que cierra: `Closes #`
+
+## Criterios de aceptación verificados
+
+- [ ] `make check STEP=N` en verde
+
+## Notas de revisión
+
+Agrega cualquier decisión o duda importante sobre los cambios.
